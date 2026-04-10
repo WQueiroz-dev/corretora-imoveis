@@ -1,0 +1,163 @@
+/* Reset e Configurações Gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    line-height: 1.6;
+}
+
+/* Header Estático */
+.header {
+    position: sticky;
+    top: 0;
+    background-color: #ffffff;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1rem 2rem;
+}
+
+/* Logo/Título */
+.logo h1 {
+    color: #3b34d5;
+    font-size: 1.8rem;
+    font-weight: bold;
+}
+
+/* Menu de Navegação */
+.nav-menu ul {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+   
+}
+
+.nav-menu a {
+    color: #000000;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 1rem;
+    transition: opacity 0.3s ease;
+}
+
+.nav-menu a:hover {
+    opacity: 0.7;
+}
+
+.whatsapp a {
+    background-color: #00c950;
+    color: white;
+    padding: 0.5rem 1.2rem;
+    border-radius: 10px;
+}
+
+/* Botões */
+.btn {
+
+    background-color: #3b34d5;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem; 
+}
+
+/* Estilo do botão (escondido no PC) */
+#btn-mobile {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    /* Faz o botão aparecer no mobile */
+    #btn-mobile {
+        display: flex;
+        padding: 0.5rem 1rem;
+        font-size: 1rem;
+        border: none;
+        background: none;
+        cursor: pointer;
+        color: #3b34d5;
+        align-items: center;
+        gap: 0.5rem;
+    }
+
+    /* Desenha o ícone de 3 barras */
+    #hamburger {
+        border-top: 1.9px solid;
+        width: 20px;
+    }
+    #hamburger::after, #hamburger::before {
+        content: '';
+        display: block;
+        width: 20px;
+        height: 1.8px;
+        background: currentColor;
+        margin-top: 5px;
+    }
+
+    /* Esconde o menu e prepara para o efeito de "aparecer" */
+    .nav-menu {
+        display: none; 
+        position: absolute;
+        width: 100%;
+        top: 70px; 
+        right: 0px;
+        background: #ffffff;
+        z-index: 1000;
+        height: auto;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    /* Quando clicado, o JS adiciona essa classe 'active' */
+    .nav-menu.active {
+        display: block;
+    }
+
+    /* Ajusta os links para ficarem um abaixo do outro */
+    .nav-menu ul {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .nav-menu a {
+        padding: 1rem 2rem;
+        border-bottom: 1px solid #f1f1f1;
+        display: block;
+    }
+
+    .nav-menu {
+        display: none; 
+        position: absolute;
+        width: 50%;
+        top: 60px; 
+        right: 0;
+        background: #ffffff;
+        z-index: 1000;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .whatsapp a {
+    background-color: green;
+    color: white;
+    border-radius: 0%;
+    
+}
+
+    /* ESSA É A CLASSE QUE O JS ATIVA */
+    .nav-menu.active {
+        display: block; /* Mostra o menu quando clicado */
+    }
+}
+
+

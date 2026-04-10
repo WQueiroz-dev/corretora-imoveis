@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Horizonte Imóveis</title>
+    <link rel="stylesheet" href="../assets/css/home.css">
+    <link rel="stylesheet" href="../assets/css/base.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Header Estático -->
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">
+                <h1>HorizonteImóveis</h1>
+            </div>
+            <button id="btn-mobile">
+                <span id="hamburger"></span>
+            </button>
+            <nav class="nav-menu" id="nav">
+                <ul>
+                    <li><a href="#alugar">Alugar</a></li>
+                    <li><a href="#comprar">Comprar</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li class="whatsapp"><a href="https://wa.me/5585999999999" target="_blank">WhatsApp</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section class="banner-family">
+            <div class="image-banner">
+                <img src="../assets/images/familia.jpg" alt="Imagem de uma família feliz" class="family">
+                <h1>Encontre o lugar onde sua história acontece</h1>
+                <p>Milhares de opções para você e sua família viverem momentos <br>inesquecíveis.</p>
+                <form class="filters">
+                    <div class="filter-group">
+                        <label for="precoMax">Valor máximo</label>
+                        <input type="number" id="precoMax" name="precoMax" placeholder="Ex: 3050,00">
+                    </div>
+                    <div class="filter-group">
+                        <label for="bairro">Bairro</label>
+                        <input type="text" id="bairro" name="bairro" placeholder="Ex: Centro">
+                    </div>
+                    <div class="filter-group">
+                        <label for="cidade">Cidade</label>
+                        <input type="text" id="cidade" name="cidade" placeholder="Ex: Foz do Iguaçu">
+                        <button class="btn btn-form" type="submit">Buscar</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+    <section class="imoveis-destaque">
+        
+        <h2>Imóveis em destaque</h2>
+
+        <p>Confira nossa seleção exclusiva de imóveis que acabaram de chegar.</p>
+
+        <div class="properties-grid" id="featuredGrid"></div>
+    </section>
+    <script src="../assets/js/home.js"></script>
+</body>
+
+</html>

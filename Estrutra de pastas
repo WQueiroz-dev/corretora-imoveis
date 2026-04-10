@@ -1,0 +1,41 @@
+corretora-imoveis/
+│
+├── frontend/
+│   ├── public/
+│   │   ├── index.html
+│   │   └── imovel.html
+│   │
+│   ├── admin/
+│   │   ├── login.html
+│   │   ├── dashboard.html
+│   │   └── novo-imovel.html
+│   │
+│   ├── assets/
+│   │   ├── css/
+│   │       ├── base.css
+│   │       └── home.css
+│   │       └── imovel.css
+│   │       └── admin.css
+│   │       └── login.css
+│   │   ├── js/
+│   │       ├── home.js
+│   │       └── imovel.js
+│   │       └── login.js
+│   │       └── admin.js
+│   │   └── images/
+│   │
+│   └── services/
+│       └── imoveis.service.js
+│
+├── backend/
+│   ├── firebase/
+│   │   ├── firebase-config.js
+│   │   ├── auth.js
+│   │   └── imoveis.repository.js
+│   │
+│   └── rules.txt
+│
+├── .env
+├── .gitignore
+└── README.md
+
